@@ -1,0 +1,1 @@
+"use strict";exports.id=643,exports.ids=[643],exports.modules={4807:(s,e,t)=>{t.d(e,{S:()=>o});let o=process.env.NEXT_PUBLIC_SITE_URL||"https://hotelsaiplaza.com"}};

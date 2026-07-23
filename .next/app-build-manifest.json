@@ -1,30 +1,120 @@
 {
   "pages": {
-    "/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/page.js"
+    "/_not-found/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/app/_not-found/page-fce9bcb101e7d56c.js"
     ],
     "/layout": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/css/app/layout.css",
-      "static/chunks/app/layout.js"
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/css/3d8ed201d5341783.css",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/648-f6d1fe1e15dba17c.js",
+      "static/chunks/147-8794f6edacd0e947.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/layout-a5bf3f9111466724.js"
     ],
-    "/gallery/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/gallery/page.js"
+    "/about/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/648-f6d1fe1e15dba17c.js",
+      "static/chunks/145-d7f8d504c9927ea2.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/about/page-850e71175ca12d6c.js"
     ],
     "/banquet-hall/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/banquet-hall/page.js"
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/648-f6d1fe1e15dba17c.js",
+      "static/chunks/145-d7f8d504c9927ea2.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/banquet-hall/page-eae67b4c6b289380.js"
+    ],
+    "/contact/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/760-7f2a1c9cc075c8a6.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/contact/page-2d987491fa739b7b.js"
     ],
     "/book/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/chunks/app/book/page.js"
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/760-7f2a1c9cc075c8a6.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/953-4d2606ee7f2565f9.js",
+      "static/chunks/app/book/page-04a56e45b7f0479f.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/648-f6d1fe1e15dba17c.js",
+      "static/chunks/145-d7f8d504c9927ea2.js",
+      "static/chunks/760-7f2a1c9cc075c8a6.js",
+      "static/chunks/348-a6e41bc966c2914c.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/953-4d2606ee7f2565f9.js",
+      "static/chunks/app/page-b7b6aac818c609ee.js"
+    ],
+    "/gallery/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/648-f6d1fe1e15dba17c.js",
+      "static/chunks/145-d7f8d504c9927ea2.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/gallery/page-21f2cd603f82fb01.js"
+    ],
+    "/restaurant/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/145-d7f8d504c9927ea2.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/restaurant/page-5085e39a6feb3ead.js"
+    ],
+    "/rooms/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-411c0e320fe15393.js",
+      "static/chunks/117-521b3ac26411125a.js",
+      "static/chunks/main-app-312ef491824c1c60.js",
+      "static/chunks/590-17054e41c9cbff3f.js",
+      "static/chunks/241-e664db09f3a881a9.js",
+      "static/chunks/648-f6d1fe1e15dba17c.js",
+      "static/chunks/145-d7f8d504c9927ea2.js",
+      "static/chunks/869-d98e750545ab4d4c.js",
+      "static/chunks/app/rooms/page-d8ad9d286c143fef.js"
     ]
   }
 }

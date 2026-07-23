@@ -1,0 +1,5 @@
+{
+  "/book/page": "app/book/page.js",
+  "/banquet-hall/page": "app/banquet-hall/page.js",
+  "/gallery/page": "app/gallery/page.js"
+}
